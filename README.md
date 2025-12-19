@@ -53,6 +53,9 @@ The dashboard transforms raw CSV sales data into usable business intelligence th
 It enables quick understanding of overall performance, product demand, customer value, and profit fluctuations.  
 
 ---
+## Dashboard
+<img width="2968" height="1304" alt="image" src="https://github.com/user-attachments/assets/b0576f70-cdce-43f5-96e6-6104848875d1" />
+
 
 ## 👨‍💻 Author  
 **Shreyash Vishwakarma**  
